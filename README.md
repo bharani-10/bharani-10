@@ -1,6 +1,6 @@
 # 👋 Bharani R
 
-**Machine Learning & Generative AI Engineer **
+**Machine Learning & Generative AI Engineer**
 
 ---
 🧠 About Me
